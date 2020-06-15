@@ -17,3 +17,5 @@
 15. There are lots of string methods to change and detect string types
 16. Lists in python are surrounded by hard brackets
 17. to comment out lines in python, use three single quotes before and after the lines of code
+18. to comment out one line in python, use a hashtag/number sign/octothorp
+19. Learned how to loop fruits in a list, and split them into different sublists
