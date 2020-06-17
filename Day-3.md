@@ -39,9 +39,51 @@
 *  First, create an .html file that is saved in my work folder
 *  HTML files are opened in web browsers as default (for example, when I open an HTML file, it opens in Chrome)
 *  We named the .HTML file "index" because index usually means the home page of a website (we looked at examples on the cnn and cbc websites)
-*  In HTML, always start with an <html> tag that is closed with </html>
+*  In HTML, always start with:
 ```
 <html>
 
+</html>
+```
+*  Next, add head and body tags which are also parts of an HTML website. We indent on the body and head tags to stay organised
+```
+<html>
+    <head>
+    </head>
+    <body>
+    </body>
+</html>
+```
+*  After, we added the <title> tag which is what shows up on the tab in a web browser. We again indent to show that the title tag is part of the head tag.
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+    </head>
+    <body>
+    </body>
+</html>
+```
+*  Then, we added an <h1> tag in the body section which is a heading text on the website. 
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+    </body>
+</html>
+```
+*  We then created a <p> tag which makes a paragraph
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+    </body>
 </html>
 ```
