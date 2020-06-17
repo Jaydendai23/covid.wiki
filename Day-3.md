@@ -64,7 +64,7 @@
     </body>
 </html>
 ```
-*  Then, we added an <h1> tag in the body section which is a heading text on the website. 
+*  Then, we added an h1 tag in the body section which is a heading text on the website. 
 ```
 <html>
     <head>
@@ -75,7 +75,7 @@
     </body>
 </html>
 ```
-*  We then created a <p> tag which makes a paragraph
+*  We then created a p tag which makes a paragraph
 ```
 <html>
     <head>
