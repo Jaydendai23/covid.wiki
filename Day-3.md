@@ -87,7 +87,7 @@
     </body>
 </html>
 ```
-*  Learned how to create a very important tag named the a tag, which helps link to other websites
+*  Learned how to create a very important tag named the anchor tag, which helps link to other websites
 ```
 <html>
     <head>
@@ -97,6 +97,47 @@
         <h1>Covid-19 Dashboard</h1>
         <p>This website will provide Covid19 Data</p>
         <a href="youtube.com">Click Here for Youtube</a>
+    </body>
+</html>
+```
+*  Then, we changed the target to _blank which means the link opens in a new tab
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a>
+    </body>
+</html>
+```
+*  We learned about the image tag which does not have a closing tag. This tag is used to get images from either the internet or from your local computer. In this example, the image is sourced from my computer.
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a>
+        <img src="pikachu.jpg">
+    </body>
+</html>
+```
+*  the break tag helps to act as an "enter" button, so that there is a break between elements
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg">
     </body>
 </html>
 ```
