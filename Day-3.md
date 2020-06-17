@@ -19,5 +19,17 @@
 
 **4.  Begin using brackets**
 *  Open work folder where we will be finding and saving our code
+*  Immediately, the code pieces that we worked in the past few days will show up in the editor
 *  Brackets = IDE, which is Integrated Development Environment
 *  This gives us several benefits such as access to files, line numbering, and code completion (this means that it will give you suggestions for code elements when you type)
+*  Alternatively, you can use textedit or notepad (for pc), and choose plain text for the format to write code
+
+**5.  Watched video to learn about web programming**
+*  Learned about HTML, CSS, and Javascript, and their role in the internet
+*  All websites use the three types of code for a complete website
+*  HTML is the builder (hypertext markup language) 
+*  CSS is the artist (cascading style sheets)
+*  Javascript is the wizard
+*  HTML creates all the content and organization of the content (for example adding images and text with no styling)
+*  CSS styles the content created in HTML so that the website looks visually appealing (adding things like backgrounds, centering text, fonts, and more)
+*  Javascript adds functionality to a website so that the user can interact with your website (however, javascript is the programming language of the web so it can really only be effective online, giving it some limitations)
