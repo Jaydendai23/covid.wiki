@@ -54,7 +54,7 @@
     </body>
 </html>
 ```
-*  After, we added the <title> tag which is what shows up on the tab in a web browser. We again indent to show that the title tag is part of the head tag.
+*  After, we added the title tag which is what shows up on the tab in a web browser. We again indent to show that the title tag is part of the head tag.
 ```
 <html>
     <head>
@@ -84,6 +84,19 @@
     <body>
         <h1>Covid-19 Dashboard</h1>
         <p>This website will provide Covid19 Data</p>
+    </body>
+</html>
+```
+*  Learned how to create a very important tag named the a tag, which helps link to other websites
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com">Click Here for Youtube</a>
     </body>
 </html>
 ```
