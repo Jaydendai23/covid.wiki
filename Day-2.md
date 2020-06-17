@@ -11,3 +11,13 @@
 *  CSV stands for comma seperated values
 *  We want JSON as well, which is really good for moving different data sets around the web. It is also both machine and human readable which helps us out
 *  JSON stands for Javascript Object Notation
+4. Began a CSV format to JSON format code
+*  Started with opening the CSV file
+*  Read the CSV file using "r"
+*  There are three options being "r" read, "w" write, and append
+*  After reading the CSV file we closed it to save memory on our computer
+*  We then created a loop to run through the read data and printed the data to make sure that it worked
+*  We split the data at the commas since the values were comma separated
+*  We then appended the empty list we created previously (conflist) so that there was the value of something, then the name of something following it (ex. "pname":panme)
+*  Finally, we had to export the results into a new file
+   
