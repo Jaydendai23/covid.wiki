@@ -19,5 +19,5 @@
 *  We then created a loop to run through the read data and printed the data to make sure that it worked
 *  We split the data at the commas since the values were comma separated
 *  We then appended the empty list we created previously (conflist) so that there was the value of something, then the name of something following it (ex. "pname":pname)
-*  Finally, we had to export the results into a new file
+*  Finally, we had to export the results into a new file with the entire day's data on it instead of the five lines we used for testing
    
