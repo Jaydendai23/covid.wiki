@@ -141,3 +141,136 @@
     </body>
 </html>
 ```
+**7.  Creating CSS styling in out HTML document**
+*  We created a style tag in the head of our HTML document
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+        
+        <style>
+        </style>
+        
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg">
+    </body>
+</html>
+```
+*  We added font changes by using the font-family element
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+        
+        <style>
+            body{
+                font-family: sans-serif;
+            }
+        </style>
+        
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg">
+    </body>
+</html>
+```
+*  Changed the colors of the body using the color element
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+        
+        <style>
+            body{
+                font-family: sans-serif;
+                color: aquamarine;
+            }
+        </style>
+        
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg">
+    </body>
+</html>
+```
+*  Changed the size of our image using inline styling
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+        
+        <style>
+            body{
+                font-family: sans-serif;
+                color: aquamarine;
+            }
+        </style>
+        
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg" style="width:300px;">
+    </body>
+</html>
+```
+*  used the padding element to create spaces next to the image
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+        
+        <style>
+            body{
+                font-family: sans-serif;
+                color: aquamarine;
+                margin: 40px;
+            }
+        </style>
+        
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg" style="width:300px; padding:20px">
+    </body>
+</html>
+```
+*  Created a container class which can affect certain elements in HTML. In my case, I changed my p tag
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+        
+        <style>
+            body{
+                font-family: sans-serif;
+                color: aquamarine;
+                margin: 40px;
+            }
+            .container{
+                background-color: hotpink;
+            }
+        </style>
+        
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p class="container">This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg" style="width:300px; padding:20px">
+    </body>
+</html>
+```
