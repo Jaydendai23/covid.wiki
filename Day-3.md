@@ -40,6 +40,7 @@
 *  HTML files are opened in web browsers as default (for example, when I open an HTML file, it opens in Chrome)
 *  We named the .HTML file "index" because index usually means the home page of a website (we looked at examples on the cnn and cbc websites)
 *  In HTML, always start with an <html> tag that is closed with </html>
+
 ```<html>
 
 </html>```
