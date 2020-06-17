@@ -33,3 +33,13 @@
 *  HTML creates all the content and organization of the content (for example adding images and text with no styling)
 *  CSS styles the content created in HTML so that the website looks visually appealing (adding things like backgrounds, centering text, fonts, and more)
 *  Javascript adds functionality to a website so that the user can interact with your website (however, javascript is the programming language of the web so it can really only be effective online, giving it some limitations)
+*  We then came together to talk about a summary of the information we learned about in the video
+
+**6.  Creating new code files**
+*  First, create an .html file that is saved in my work folder
+*  HTML files are opened in web browsers as default (for example, when I open an HTML file, it opens in Chrome)
+*  We named the .HTML file "index" because index usually means the home page of a website (we looked at examples on the cnn and cbc websites)
+*  In HTML, always start with an <html> tag that is closed with </html>
+```<html>
+
+</html>```
