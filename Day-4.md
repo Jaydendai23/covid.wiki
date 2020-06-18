@@ -90,7 +90,7 @@
 </style>
 ```
 *  There are lots of components you can add to your website - find them [here](https://materializecss.com/badges.html)
-*  Add a nav bar by copying code from the website right into the index.html file (find the copied code [here](https://materializecss.com/navbar.html))
+*  Add a nav bar by copying code from the website right into the index.html file's body tags (find the copied code [here](https://materializecss.com/navbar.html))
 ```
 <html>
     <head>
@@ -116,3 +116,13 @@
     </body>
 </html>
 ```
+*  Since I found the logo component of the code to be too close to the left side of the screen, I added a padding to the left of the component
+```
+  <style>
+            .nav-wrapper{
+                padding-left: 20px;
+            }
+  </style>
+```
+
+        
