@@ -124,5 +124,17 @@
             }
   </style>
 ```
-
-        
+*  We then tried to replace the logo text with an actual icon by copying another piece of code into our index.html code's head tags (find copied code [here](https://materializecss.com/icons.html))
+```
+ <head>
+        <title>Covid19 Data</title>
+        <link rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script> 
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+ </head>
+```
+*  I had to replace the text with this code to create a logo instead of the text (In this case, the logo was an android logo)
+```
+<i class="large material-icons">android</i>
+```
