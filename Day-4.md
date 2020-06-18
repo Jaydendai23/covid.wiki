@@ -39,5 +39,10 @@
 ```
 <img src="pikachu.jpg">
 ```
+*  The anchor tag is used to introduce a hyperlink to your website
+```
+<a href="youtube.com" target="_blank">Click Here for Youtube</a>
+```
+*  Off topic note: http is a set of rules that allows information to be sent over the internet (When there is a "s" after the http, it means that the connection is secure and encrypted meaning your data is safer)
 
 **6.  **
