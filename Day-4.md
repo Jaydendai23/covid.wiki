@@ -138,3 +138,22 @@
 ```
 <i class="large material-icons">android</i>
 ```
+*  I then learned how to create my own custom logo by inserting an image src instead of the above code
+```
+ <body>
+        <nav>
+            <div class="nav-wrapper">
+              <a href="#" class="brand-logo"><img src = "skull.svg" style="width:40px;"></a>
+              <ul id="nav-mobile" class="right hide-on-med-and-down">
+                <li><a href="sass.html">Sass</a></li>
+                <li><a href="badges.html">Components</a></li>
+                <li><a href="collapsible.html">JavaScript</a></li>
+              </ul>
+            </div>
+        </nav>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg">
+ </body>
+```
