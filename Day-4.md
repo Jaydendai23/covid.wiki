@@ -35,5 +35,9 @@
 ```
 <p class="container">This website will provide Covid19 Data</p>
 ```
+*  To remember: img tags do NOT have a closing tag, just an opening tag
+```
+<img src="pikachu.jpg">
+```
 
 **6.  **
