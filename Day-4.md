@@ -57,3 +57,26 @@
 *  Google design is inspired by layered paper - there are flat shapes on top of other flat shapes and this creates depth
 *  Our own webpages will be inspired by google material design
 *  We will learn how to use materialize CSS to make ourselves more efficient in coding
+
+**7.  Learning about how to use materialize CSS**
+*  Visit [here](https://materializecss.com/) to access the homepage for materialize CSS
+*  Then, open the index.html code we created last day in Brackets
+*  Copy the content in the box labelled CDN [here](https://materializecss.com/getting-started.html)
+*  CDN (content delivery network) is a web server that has all the files you need for Materialize
+*  We copy the CDN into our code to access the needed CSS and Javascript for our website like so
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+        <link rel="stylesheet" 
+         href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script> 
+    </head>
+    <body>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg">
+    </body>
+</html>
+```
