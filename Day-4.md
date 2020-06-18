@@ -191,6 +191,7 @@
   <div class="col s12 m6 l6 orange">6-columns (one-half)</div>
   <div class="col s12 m3 l3 yellow">6-columns (one-half)</div>
 </div>
+```
 *  Finally, we tried to grab a footer from [here](https://materializecss.com/footer.html) and pasted it at the bottom of our website right above the closing body tag:
 ```
 <html>
