@@ -82,3 +82,37 @@
     </body>
 </html>
 ```
+*  To overwrite the CSS from Materialize CSS, just make a style tag and add your own CSS code (example of style tags overwriting the CSS below)
+```
+<style>
+            body{
+                font-family: sans-serif;
+</style>
+```
+*  There are lots of components you can add to your website - find them [here](https://materializecss.com/badges.html)
+*  Add a nav bar by copying code from the website right into the index.html file
+```
+<html>
+    <head>
+        <title>Covid19 Data</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script> 
+    </head>
+    <body>
+        <nav>
+            <div class="nav-wrapper">
+              <a href="#" class="brand-logo">Logo</a>
+              <ul id="nav-mobile" class="right hide-on-med-and-down">
+                <li><a href="sass.html">Sass</a></li>
+                <li><a href="badges.html">Components</a></li>
+                <li><a href="collapsible.html">JavaScript</a></li>
+              </ul>
+            </div>
+        </nav>
+        <h1>Covid-19 Dashboard</h1>
+        <p>This website will provide Covid19 Data</p>
+        <a href="youtube.com" target="_blank">Click Here for Youtube</a><br>
+        <img src="pikachu.jpg">
+    </body>
+</html>
+```
