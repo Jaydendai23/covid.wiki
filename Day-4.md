@@ -263,3 +263,6 @@
     </body>
 </html>
 ```
+**8.  Uploading Code**
+*  My last step was to add the code I created today into Github
+*  Find my repository [here](https://github.com/Jaydendai23/covid)
