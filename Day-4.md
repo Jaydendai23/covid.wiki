@@ -44,5 +44,16 @@
 <a href="youtube.com" target="_blank">Click Here for Youtube</a>
 ```
 *  Off topic note: http is a set of rules that allows information to be sent over the internet (When there is a "s" after the http, it means that the connection is secure and encrypted meaning your data is safer)
+*  HTTP stands for hyper text transfer protocol
 
-**6.  **
+**6.  Google Material Design**
+*  Gameof5 is built using google's material design, and so is gmail and a bunch of other google services
+*  Google has a set of design rules that tells the employees how their software should look
+*  Looks very simplistic, using lots of blocky colors in dynamic shapes
+*  Colors fit very well with what the content is
+*  All google websites use Roboto - it is google's font (it is sans serif and looks a bit like arial)
+*  FABs are used across google services and increase functionality
+*  Google design is made to have layers (for example buttons on top of a flat layer)
+*  Google design is inspired by layered paper - there are flat shapes on top of other flat shapes and this creates depth
+*  Our own webpages will be inspired by google material design
+*  We will learn how to use materialize CSS to make ourselves more efficient in coding
