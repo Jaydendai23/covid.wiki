@@ -1,0 +1,35 @@
+**1. Review of Gameof5**
+*  Find Gameof5 [Here](https://gameof5.com/d.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerCovid)
+*  In Gameof5 click on the bars of xp points to find what comments teachers have given
+
+**2. Wiki check**
+* Include lots of code snippets and details so that wikis are easier to follow
+
+**3. Summary of what to do today **
+*  Will learn about materialize CSS 
+*  This will help us make websites that look like pieces of google software
+
+**4.  Quiz**
+*  Focused on elements of CSS and HTML
+*  Received full score (8/8)
+*  Find full results [here](https://docs.google.com/forms/d/e/1FAIpQLSfH_t_4oFrz7uU2QH-ljN7j1nlB1soXeApi23Ad6aIVQVwJxA/viewscore?sid=23880eb9e8b497d6&vc=0&c=0&w=1&token=qxC6yHIBAAA.WHsRCmqwzacrHM76eiFqOA.KjFiMGtu3smY1nFbMovNfA&viewscore=AE0zAgBwDt-F2oTQ7TMYHsCqiJilQ1sLt39igVAAnB1k)
+
+**5.  Quiz Notes**
+*  Usually try not to use inline CSS as it is a "quick and dirt" type of thing
+*  Inline CSS makes your code ugly
+*  there are practically infinite class names
+*  Internal CSS is code placed within style tags
+```
+<style>
+            body{
+                font-family: sans-serif;
+                color: aquamarine;
+                margin: 40px;
+            }
+            .container{
+                background-color: hotpink;
+            }
+</style>
+```
+
+**5.  **
