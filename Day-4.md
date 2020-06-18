@@ -18,7 +18,7 @@
 *  Usually try not to use inline CSS as it is a "quick and dirt" type of thing
 *  Inline CSS makes your code ugly
 *  there are practically infinite class names
-*  Internal CSS is code placed within style tags
+*  Internal CSS is code placed within style tags (example provided below)
 ```
 <style>
             body{
@@ -30,6 +30,10 @@
                 background-color: hotpink;
             }
 </style>
+```
+*  Use the class property within an HTML tag to affect the contents of the tag (example below)
+```
+<p class="container">This website will provide Covid19 Data</p>
 ```
 
 **6.  **
