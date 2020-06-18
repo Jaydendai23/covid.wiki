@@ -5,7 +5,7 @@
 **2. Wiki check**
 * Include lots of code snippets and details so that wikis are easier to follow
 
-**3. Summary of what to do today **
+**3. Summary of what to do today**
 *  Will learn about materialize CSS 
 *  This will help us make websites that look like pieces of google software
 
@@ -32,4 +32,4 @@
 </style>
 ```
 
-**5.  **
+**6.  **
