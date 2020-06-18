@@ -15,7 +15,7 @@
 *  Find full results [here](https://docs.google.com/forms/d/e/1FAIpQLSfH_t_4oFrz7uU2QH-ljN7j1nlB1soXeApi23Ad6aIVQVwJxA/viewscore?sid=23880eb9e8b497d6&vc=0&c=0&w=1&token=qxC6yHIBAAA.WHsRCmqwzacrHM76eiFqOA.KjFiMGtu3smY1nFbMovNfA&viewscore=AE0zAgBwDt-F2oTQ7TMYHsCqiJilQ1sLt39igVAAnB1k)
 
 **5.  Quiz Notes**
-*  Usually try not to use inline CSS as it is a "quick and dirt" type of thing
+*  Usually try not to use inline CSS as it is a "quick and dirty" type of thing
 *  Inline CSS makes your code ugly
 *  there are practically infinite class names
 *  Internal CSS is code placed within style tags (example provided below)
