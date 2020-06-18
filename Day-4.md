@@ -90,7 +90,7 @@
 </style>
 ```
 *  There are lots of components you can add to your website - find them [here](https://materializecss.com/badges.html)
-*  Add a nav bar by copying code from the website right into the index.html file
+*  Add a nav bar by copying code from the website right into the index.html file (find the copied code [here](https://materializecss.com/navbar.html))
 ```
 <html>
     <head>
