@@ -67,3 +67,49 @@
 *  Change "Source" to master branch and copy the link into a new tab - this is where the website will be found
 *  I had an issue where the website would not be found at jaydendai23.github.io/covid/
 *  This was solved by adding index.html/ at the end of the link 
+*  Side-note: you can make sub-branches of your code for people to edit on together
+*  Side-note: you can purchase domains and use Github to link your content to that domain
+
+**1. Making a Nice List**
+*  Visit the materializeCSS website [here](https://materializecss.com/)
+*  Go to components then [collections](https://materializecss.com/collections.html)
+*  Scroll down to the "avatar" content and copy the content
+*  Paste the code into the "list" part of the grid instead of text
+```
+          <div class="col s12 m3 l3">
+              <ul class="collection">
+                <li class="collection-item avatar">
+                  <img src="pikachu.jpg" alt="" class="circle">
+                  <span class="title">Title</span>
+                  <p>First Line <br>
+                     Second Line
+                  </p>
+                  <a href="#!" class="secondary-content"><i class="material-icons">grade</i></a>
+                </li>
+                <li class="collection-item avatar">
+                  <i class="material-icons circle">folder</i>
+                  <span class="title">Title</span>
+                  <p>First Line <br>
+                     Second Line
+                  </p>
+                  <a href="#!" class="secondary-content"><i class="material-icons">grade</i></a>
+                </li>
+                <li class="collection-item avatar">
+                  <i class="material-icons circle green">insert_chart</i>
+                  <span class="title">Title</span>
+                  <p>First Line <br>
+                     Second Line
+                  </p>
+                  <a href="#!" class="secondary-content"><i class="material-icons">grade</i></a>
+                </li>
+                <li class="collection-item avatar">
+                  <i class="material-icons circle red">play_arrow</i>
+                  <span class="title">Title</span>
+                  <p>First Line <br>
+                     Second Line
+                  </p>
+                  <a href="#!" class="secondary-content"><i class="material-icons">grade</i></a>
+                </li>
+              </ul>
+          </div>
+```
