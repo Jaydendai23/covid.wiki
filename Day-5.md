@@ -60,5 +60,10 @@
 ```
 <i class="large material-icons">android</i>
 ```
+
 **5.  Learning About Github Pages**
 *  Github pages helps us share our repositories with the world
+*  Start with going to the settings of your repository and scroll down to "Github Pages" (find the link [here](https://github.com/Jaydendai23/covid/settings))
+*  Change "Source" to master branch and copy the link into a new tab - this is where the website will be found
+*  I had an issue where the website would not be found at jaydendai23.github.io/covid/
+*  This was solved by adding index.html/ at the end of the link 
