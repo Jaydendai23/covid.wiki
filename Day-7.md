@@ -104,3 +104,57 @@ function functionname() {code}
         
     </script>
 ```
+*  this helps the website load much more quickly since there is less data to load
+*  Reminder on loops: there are three parts - 1) counter 2) loop condition 3 increment or decrement (this is my loop from my code)*
+```
+            for (i=0; i<5;i++) {
+                myhtml = myhtml + "<li class='collection-item avatar'>";
+                myhtml = myhtml + "<i class='material-icons circle'>folder</i>"
+                myhtml = myhtml + "<b>" + data[i]['pname'] + "</b><br>";
+                myhtml = myhtml + data[i]['confirmed'] + "</li>";
+            }
+```
+*  Finally, I copied over an if statement into my code (so that if there is no city name then there will be the country name displayed)
+```
+                if (data[i]['pname'] == "") {
+                    myhtml = myhtml + "<b>" + data[i]['cname'] + "</b><br>";
+                } else {
+                    myhtml = myhtml + "<b>" + data[i]['pname'] + ", " + data[i]['cname'] + "</b><br>";
+                }
+```
+
+**4.  Learning to map**
+*  We copied this code: from the [leaflet website](https://leafletjs.com/download.html)
+```
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.6.0/dist/leaflet.css"
+      integrity="sha512-xwE/Az9zrjBIphAcBb3F6JVqxf46+CDLwfLMHloNu6KEQCAWi6HcDUbeOfBIptF7tcCzusKFjFw2yuvEpDL9wQ=="
+      crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.6.0/dist/leaflet.js"
+      integrity="sha512-gZwIG9x3wUXg2hdXF6+rVkLF/0Vi9U8D2Ntg4Ga5I5BZpVkVxlJWbSQtXPSiUTtC0TjtGOmxa1AJPuV0CPthew=="
+      crossorigin=""></script>
+```
+*  We then visited [this site](https://maptimeboston.github.io/leaflet-intro/) to copy this code into our body:
+```
+ <div id="map" style="height:500px;"></div>
+```
+*  Then, we visited [this site](https://maptimeboston.github.io/leaflet-intro/) and copied this script code:
+```
+<script>
+
+  // initialize the map
+  var map = L.map('map').setView([42.35, -71.08], 13);
+
+  // load a tile layer
+  L.tileLayer('http://tiles.mapc.org/basemap/{z}/{x}/{y}.png',
+    {
+      attribution: 'Tiles by <a href="http://mapc.org">MAPC</a>, Data by <a href="http://mass.gov/mgis">MassGIS</a>',
+      maxZoom: 17,
+      minZoom: 9
+    }).addTo(map);
+
+</script>
+```
+*   We then took a look of basemaps [here](https://carto.com/help/building-maps/basemap-list/), and copied [this url](https://{s}.basemaps.cartocdn.com/rastertiles/light_nolabels/{z}/{x}/{y}.png) into the the basemaps part of my code instead of the mass. basemap from before
+```
+L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/light_nolabels/{z}/{x}/{y}.png'
+```
